@@ -1,0 +1,8 @@
+Flask
+SQLAlchemy
+celery
+redis
+marshmallow
+pydantic
+requests
+pytest
